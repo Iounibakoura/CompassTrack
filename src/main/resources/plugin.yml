@@ -1,0 +1,15 @@
+name: CompassTrack
+version: 1.0.0
+main: dev.compasstrack.CompassTrackPlugin
+api-version: "1.21"
+description: Give players compasses that track other players.
+commands:
+  compasstrack:
+    description: Give a compass that tracks a player.
+    usage: /compasstrack give <player> <target>
+    permission: compasstrack.use
+    aliases: [ctrack]
+permissions:
+  compasstrack.use:
+    description: Allows use of /compasstrack
+    default: op
